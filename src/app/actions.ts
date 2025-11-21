@@ -3,6 +3,8 @@
 import { z } from 'zod';
 import { getPersonalizedRecommendations } from '@/ai/flows/personalized-tech-recommendations';
 import type { TechRecommendationsInput } from '@/ai/flows/types';
+import { contactSchema } from '@/lib/schemas';
+
 
 // AI Recommender
 const recommendationSchema = z.object({
@@ -21,12 +23,6 @@ export async function generateRecommendationsAction(data: TechRecommendationsInp
 }
 
 // Contact Form
-export const contactSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email address." }),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
-});
-
 export async function submitContactFormAction(data: z.infer<typeof contactSchema>) {
   // Simulate sending an email or saving to DB
   console.log('Contact form data received:', data);
