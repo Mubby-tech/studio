@@ -18,13 +18,13 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const heroData = {
-  name: "Alex Doe",
-  title: "Full-Stack Developer",
+  name: "Mubarak Iddris",
+  title: "IT Student",
   statement: "I build elegant and efficient web applications. Passionate about clean code and user-centric design.",
 };
 
 export const aboutData = {
-  bio: "Hello! I'm Alex, a full-stack developer with a passion for creating beautiful and functional web applications. With a background in computer science and several years of hands-on experience, I have honed my skills in both front-end and back-end development. I thrive in collaborative environments and am always eager to learn new technologies and take on challenging projects. When I'm not coding, I enjoy hiking, photography, and exploring new coffee shops.",
+  bio: "Hello! I'm Mubarak, an IT student at the University of Ghana with a passion for creating beautiful and functional web applications. I have honed my skills in both front-end and back-end development. I thrive in collaborative environments and am always eager to learn new technologies and take on challenging projects. When I'm not coding, I enjoy hiking, photography, and exploring new coffee shops.",
 };
 
 export const projects: Project[] = [
@@ -76,23 +76,17 @@ export const skills: Skill[] = [
 
 export const experiences: Experience[] = [
   {
-    role: 'Senior Software Engineer',
+    role: 'IT Intern',
     company: 'Tech Solutions Inc.',
-    period: '2020 - Present',
-    description: 'Led the development of a new microservices-based architecture, improving system scalability and performance by 30%. Mentored junior developers and conducted code reviews.',
-  },
-  {
-    role: 'Full-Stack Developer',
-    company: 'Web Innovators',
-    period: '2018 - 2020',
-    description: 'Developed and maintained client websites and web applications using a variety of technologies. Collaborated with designers to create responsive and user-friendly interfaces.',
+    period: '2023 - Present',
+    description: 'Assisted in the development of a new microservices-based architecture, improving system scalability and performance. Gained experience with agile development methodologies.',
   },
 ];
 
 export const education: Education[] = [
   {
-    degree: 'Bachelor of Science in Computer Science',
-    institution: 'University of Technology',
-    period: '2014 - 2018',
+    degree: 'Bachelor of Science in Information Technology',
+    institution: 'University of Ghana',
+    period: '2021 - Present',
   },
 ];
