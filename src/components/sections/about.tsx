@@ -3,16 +3,29 @@ import { SectionHeading } from '@/components/shared/section-heading';
 import { SkillsChart } from '@/components/skills-chart';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Briefcase, GraduationCap } from 'lucide-react';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import placeholderImagesData from '@/lib/placeholder-images.json';
 
 export function About() {
+  const avatarImage = placeholderImagesData.placeholderImages.find(p => p.id === 'avatar');
+
   return (
     <section id="about" className="container mx-auto px-4 sm:px-6 lg:px-8 py-24">
       <SectionHeading title="About Me" subtitle="A little bit about my journey" />
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-12">
         <div className="lg:col-span-3 space-y-8">
           <Card className="bg-card">
-            <CardHeader>
-              <CardTitle className="font-headline text-2xl">Who am I?</CardTitle>
+            <CardHeader className="flex flex-row items-center gap-4">
+              {avatarImage && (
+                <Avatar className="h-20 w-20">
+                  <AvatarImage src={avatarImage.imageUrl} alt={aboutData.name} data-ai-hint={avatarImage.imageHint} />
+                  <AvatarFallback>{aboutData.name.charAt(0)}</AvatarFallback>
+                </Avatar>
+              )}
+              <div className="flex-1">
+                <CardTitle className="font-headline text-2xl">{aboutData.name}</CardTitle>
+                <p className="text-sm text-muted-foreground">{aboutData.title}</p>
+              </div>
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground leading-relaxed">{aboutData.bio}</p>

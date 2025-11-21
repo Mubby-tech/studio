@@ -38,3 +38,9 @@ export type SocialLink = {
   icon: LucideIcon;
   label: string;
 };
+
+export type AboutData = {
+  name: string;
+  title: string;
+  bio: string;
+};

@@ -1,4 +1,4 @@
-import type { Project, Skill, Experience, Education, NavLink, SocialLink } from './types';
+import type { Project, Skill, Experience, Education, NavLink, SocialLink, AboutData } from './types';
 import { Github, Linkedin, Twitter } from 'lucide-react';
 import placeholderImagesData from './placeholder-images.json';
 
@@ -23,7 +23,9 @@ export const heroData = {
   statement: "I build elegant and efficient web applications. Passionate about clean code and user-centric design.",
 };
 
-export const aboutData = {
+export const aboutData: AboutData = {
+  name: "Mubarak Iddris",
+  title: "IT Student at University of Ghana",
   bio: "Hello! I'm Mubarak, an IT student at the University of Ghana with a passion for creating beautiful and functional web applications. I have honed my skills in both front-end and back-end development. I thrive in collaborative environments and am always eager to learn new technologies and take on challenging projects. When I'm not coding, I enjoy hiking, photography, and exploring new coffee shops.",
 };
 

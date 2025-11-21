@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "avatar",
+      "description": "A portrait of a smiling person.",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM2OTE5NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
       "id": "project1",
       "description": "A modern e-commerce storefront with various products on display.",
       "imageUrl": "https://images.unsplash.com/photo-1634973357973-f2ed2657db3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbmxpbmUlMjBzdG9yZXxlbnwwfHx8fDE3NjM2NTk5NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
