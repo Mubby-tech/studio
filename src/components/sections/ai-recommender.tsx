@@ -13,11 +13,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { generateRecommendationsAction } from '@/app/actions';
 import { Bot, Loader2 } from 'lucide-react';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-
-const recommendationSchema = z.object({
-  projects: z.string().min(10, { message: "Please describe your projects in more detail (at least 10 characters)." }),
-  skills: z.string().min(3, { message: "Please list at least one skill (at least 3 characters)." }),
-});
+import { recommendationSchema } from '@/lib/schemas';
 
 type FormData = z.infer<typeof recommendationSchema>;
 

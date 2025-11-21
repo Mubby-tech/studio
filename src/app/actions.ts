@@ -1,16 +1,9 @@
 'use server';
 
-import { z } from 'zod';
+import type { z } from 'zod';
 import { getPersonalizedRecommendations } from '@/ai/flows/personalized-tech-recommendations';
 import type { TechRecommendationsInput } from '@/ai/flows/types';
 import { contactSchema } from '@/lib/schemas';
-
-
-// AI Recommender
-const recommendationSchema = z.object({
-  projects: z.string().min(10, { message: "Please describe your projects in more detail (at least 10 characters)." }),
-  skills: z.string().min(3, { message: "Please list at least one skill (at least 3 characters)." }),
-});
 
 export async function generateRecommendationsAction(data: TechRecommendationsInput) {
   try {
